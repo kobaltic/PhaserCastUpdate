@@ -96,7 +96,7 @@ export class DemoGame extends Phaser.Scene {
         // === STEP 2: Queue Assets for Loading ===
         this.soundManager.preload(['door_open', 'door_close', 'step_stone']);
         this.load.json('level1', 'levels/level1.json');
-        this.levelLoader.queueFile('level1');
+        this.levelLoader.queueFile('level2');
     }
 
     create() {
