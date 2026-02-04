@@ -1,0 +1,54 @@
+{
+    "name": "The Entryway",
+    "player": {
+        "angle": 0
+    },
+    "textureLookup": {
+        "1": "red_brick",
+        "2": "blue_stone",
+        "90": "exit_tex"
+    },
+    "floorTexture": "floor_tex",
+    "ceilingTexture": "ceil_tex",
+    "doorLookup": {
+        "5": {
+            "texture": "slidingDoor",
+            "jambTexture": "red_brick",
+            "speed": 0.02,
+            "type": "sliding",
+            "direction": "down"
+        }
+    },
+    "animationLookup": {
+        "15": {
+            "frames": [ "bfall1", "bfall2", "bfall3", "bfall4" ],
+            "speed": 150
+        }
+    },
+    "map": [
+        [ 1, 1, 1, 1, 1, 1, 1, 1 ],
+        [ 1, 0, 0, 0, 0, 0, 0, 1 ],
+        [ 1, 1, 1, 0, 1, 1, 0, 1 ],
+        [ 1, 1, 1, 5, 1, 1, 5, 1 ],
+        [ 1, 0, 0, 0, 0, 99, 0, 1 ],
+        [ 1, 0, 9, 0, 0, 0, 0, 1 ],
+        [ 1, 15, 0, 8, 0, 0, 0, 90 ],
+        [ 1, 1, 1, 1, 1, 1, 1, 1 ]
+    ],
+    "spriteLookup": {
+        "9": {
+            "texture": "barrel",
+            "scale": 0.5,
+            "radius": 20,
+            "isPickup": false
+        },
+        "8": {
+            "texture": "ammo",
+            "scale": 0.25,
+            "radius": 25,
+            "isPickup": true,
+            "bobSpeed": 0.05,
+            "bobAmount": 12
+        }
+    }
+}
